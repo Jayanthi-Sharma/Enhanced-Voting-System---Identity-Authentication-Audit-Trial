@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Face Verification</title>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background: #f0f0f0; }
+        h1 { margin-top: 20px; }
+        img { border: 5px solid #333; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Live Face Verification</h1>
+    <img src="{{ url_for('video_feed') }}" width="640" height="480">
+    <p>Stand in front of the camera. Access will be shown live.</p>
+</body>
+</html>

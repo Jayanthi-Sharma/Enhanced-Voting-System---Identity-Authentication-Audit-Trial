@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Vote Here</h2>
+        <form method="POST">
+            <label>Select Party:</label>
+            <select name="vote">
+                <option value="Candidate 1">BJP</option>
+                <option value="Candidate 2">Congress</option>
+                <option value="Candidate 3">AAP</option>
+                <option value="Candidate 3">TMC</option>
+                 <option value="Candidate 3">NATA</option>
+            </select>
+            <button type="submit">Vote</button>
+        </form>
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+</body>
+</html>
